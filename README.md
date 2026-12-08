@@ -4,15 +4,11 @@
 <a href="https://gold-md-by-umar.vercel.app">https://gold-md-by-umar.vercel.app</a>
 </h1>
 
-<h1 align="center">Gold-Md Whatsapp Bot Link is Here</h1>
-
 <h1 align="center">Free Whatsapp Bot Creating Video</h1>
 
 <h1 align="center">
 <a href="https://youtu.be/mor4oc2y5QI?si=pclKHhMSbv--zNth">https://youtu.be/mor4oc2y5QI?si=pclKHhMSbv--zNth</a>
-</h1>
-
-<h1 align="center">Free Whatsapp Bot Creating Video</h1>
+</h1
 
 
 <p align="center">
