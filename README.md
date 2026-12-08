@@ -32,9 +32,6 @@ If you are searching for free whatsapp bot, whatsapp ai md bot, whatsapp md, wha
 
 # Why GOLD-MD is Best?
 
-## Fast and Powerful
-Built with Go WhatsMeow, so reply is instant. No delay, no lag.
-
 ## AI Controlled
 Full AI control with .aimode command. Talk like a human, get smart replies.
 
@@ -73,12 +70,11 @@ Use .menu to see all commands. Supports 1M+ commands with rich features.
 - Auto Reply
 - Sticker Maker
 
-# How To Use Free?
-
-- Fork this repo
-- Star This repo
-- Pair your WhatsApp number
-- Send .menu in WhatsApp
-- Send .aimode for AI chat
-- Send .botlanguage for language change
-- Send .botstyle for style change
+# (  aimode ) Full Guide 
+## type ( .aimode on ) activate it Then use
+## Ai Check the bot speed
+## Ai show me the bot menu 
+## Ai Activate auto status view
+## Ai Download The Facebook video link here ( paste fb link )
+## Ai activate The antilink Here bot will found links and take actions 
+## Ai Found the Video from Youtube name " Islamic Naats Nonstop "
