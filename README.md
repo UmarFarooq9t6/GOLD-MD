@@ -77,4 +77,4 @@ Use .menu to see all commands. Supports 1M+ commands with rich features.
 ## Ai Activate auto status view
 ## Ai Download The Facebook video link here ( paste fb link )
 ## Ai activate The antilink Here bot will found links and take actions 
-## Ai Found the Video from Youtube name " Islamic Naats Nonstop "
+## Ai Found the Video from Youtube name ( Islamic Naats Nonstop )
