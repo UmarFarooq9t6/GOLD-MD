@@ -15,3 +15,65 @@
 <p align="center">
   <b>Created for group management Instant replies whatsap security protection</b>
 </p>
+
+
+# What is GOLD-MD?
+
+GOLD-MD is a Free WhatsApp Bot, Free WhatsApp AI MD Bot and Free WhatsApp MD Bot.
+
+It is an AI-controlled WhatsApp Bot built with Go WhatsMeow libraries for instant reply.
+
+If you are searching for free whatsapp bot, whatsapp ai md bot, whatsapp md, whatsapp bot free, ai whatsapp bot, md whatsapp bot, then GOLD-MD is for you.
+
+# Why GOLD-MD is Best?
+
+## Fast and Powerful
+Built with Go WhatsMeow, so reply is instant. No delay, no lag.
+
+## AI Controlled
+Full AI control with .aimode command. Talk like a human, get smart replies.
+
+## All Countries Supported
+Supports all countries users. No country restriction.
+
+## 100% Free
+No premium, no paid version. Fully free whatsapp bot for everyone.
+
+# Main Commands
+
+## .aimode - AI Chat
+Use .aimode to turn on AI mode. Bot will reply with AI.
+
+## .botlanguage - 250+ Languages
+Use .botlanguage to change bot language. Supports 250+ languages of all countries.
+
+## .botstyle - 400+ Fancy Designs
+Use .botstyle to change bot style. Supports 400+ fancy designs and stylish fonts.
+
+## .menu - 1M+ Commands
+Use .menu to see all commands. Supports 1M+ commands with rich features.
+
+# Features
+
+- Free WhatsApp Bot
+- Free WhatsApp AI MD Bot
+- Free WhatsApp MD Bot
+- AI Controlled Bot
+- 250+ Languages Support
+- 400+ Fancy Designs Support
+- 1M+ Commands Support
+- Instant Reply with Go WhatsMeow
+- Multi Device Support
+- Group Management
+- Auto Reply
+- Sticker Maker
+
+# How To Use Free?
+
+- Fork this repo
+- Star This repo
+- Pair your WhatsApp number
+- Send .menu in WhatsApp
+- Send .aimode for AI chat
+- Send .botlanguage for language change
+- Send .botstyle for style change
