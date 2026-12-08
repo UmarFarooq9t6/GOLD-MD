@@ -1,7 +1,7 @@
 <h1 align="center">Gold-Md Whatsapp Bot Link is Here</h1>
 
 <h1 align="center">
-<a href="https://gold-md-by-umar.vercel.app">https://github.com/D4XX-UMAR/GOLD-MD</a>
+<a href="https://gold-md-by-umar.vercel.app">https://gold-md-by-umar.vercel.app</a>
 </h1>
 
 <h1 align="center">Gold-Md Whatsapp Bot Link is Here</h1>
