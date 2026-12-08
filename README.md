@@ -1,10 +1,12 @@
-### Gold-Md Whatsapp Bot Link is Here
+<p align="center"><b>Gold-Md Whatsapp Bot Link is Here</b></p>
 
-### https://github.com/D4XX-UMAR/GOLD-MD
+<p align="center">
+<a href="https://github.com/D4XX-UMAR/GOLD-MD"><b>https://github.com/D4XX-UMAR/GOLD-MD</b></a> 📋 <a href="https://github.com/D4XX-UMAR/GOLD-MD"><img src="https://img.shields.io/badge/OPEN-Click_Here-25D366?style=for-the-badge" /></a>
+</p>
 
-[![OPEN](https://img.shields.io/badge/OPEN-Click_Here-green?style=for-the-badge)](https://github.com/D4XX-UMAR/GOLD-MD)
+<p align="center"><b>Gold-Md Whatsapp Bot Link is Here</b></p>
 
-**👇 Copy This Link 👇**
+
 
 <p align="center">
   <img src="https://u.pone.rs/cbpxkahx.jpg" width="400" alt="GOLD-MD" />
