@@ -1,7 +1,9 @@
-# GOLD-MD
-
 <p align="center">
-  <img src="https://u.pone.rs/cbpxkahx.jpg" width="300" alt="GOLD-MD Logo" />
+  <img src="https://u.pone.rs/cbpxkahx.jpg" width="400" alt="GOLD-MD" />
 </p>
 
-GOLD-MD - WhatsApp Bot | WhatsApp AI MD Bot in fast reply | 250+ Languages, 400+ Fancy Styles, 1M+ Commands
+<h1 align="center">GOLD-MD - WhatsApp Bot</h1>
+
+<p align="center">
+  <b>GOLD-MD is a WhatsApp AI MD Bot and WhatsApp MD Bot built with Go (WhatsMeow) for instant replies.</b>
+</p>
