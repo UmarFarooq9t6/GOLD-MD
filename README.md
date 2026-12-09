@@ -18,7 +18,7 @@
 <h1 align="center">Free Pair And Connect Whatsapp Bot</h1>
 
 <p align="center">
-  <b>Created for group management Instant replies whatsap security protection</b>
+  <b>Created For Whatsapp Privacy Protector</b>
 </p>
 
 
