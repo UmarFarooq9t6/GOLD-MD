@@ -26,8 +26,6 @@
 
 GOLD-MD is a Free WhatsApp Bot, Free WhatsApp AI MD Bot and Free WhatsApp MD Bot.
 
-It is an AI-controlled WhatsApp Bot built with Go WhatsMeow libraries for instant reply.
-
 If you are searching for free whatsapp bot, whatsapp ai md bot, whatsapp md, whatsapp bot free, ai whatsapp bot, md whatsapp bot, then GOLD-MD is for you.
 
 # Why GOLD-MD is Best?
@@ -37,6 +35,9 @@ Full AI control with .aimode command. Talk like a human, get smart replies.
 
 ## All Countries Supported
 Supports all countries users. No country restriction.
+
+## Supported Powerful Downloading Engines 
+The bot can download Facebook Tiktok Instagram Youtube And more platforms  check in ( .downloader ) Menu heavy videos up to 40gb+ Without any crash lag freeze and Downloading Speed Is 100mbs/Second for instant download 
 
 ## 100% Free
 No premium, no paid version. Fully free whatsapp bot for everyone.
