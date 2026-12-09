@@ -86,9 +86,9 @@ Use .menu to see all commands. Supports 1M+ commands with rich features.
 - 
 # when any name you set in .aimode Then bot works with same Prefix like you have setted ( .aimode prefix king ) then your .aimode prefix is ( king ) now you have to type 
 
-### king check bot speed 
-### king check uptime
-### king show bot menu
+- king check bot speed 
+- king check uptime
+- king show bot menu
 
 # set your own prefix on Aimode 
 
