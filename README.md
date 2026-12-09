@@ -50,7 +50,7 @@ Use .aimode to turn on AI mode. Bot will reply with AI.
 ## .botlanguage - 250+ Languages
 Use .botlanguage to change bot language. Supports 250+ languages of all countries.
 
-## .botstyle - 400+ Fancy Designs
+## .botstyle - 480+ Fancy Designs
 Use .botstyle to change bot style. Supports 400+ fancy designs and stylish fonts.
 
 ## .menu - 1M+ Commands
