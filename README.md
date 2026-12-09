@@ -71,18 +71,21 @@ Use .menu to see all commands. Supports 1M+ commands with rich features.
 - Sticker Maker
 
 # (  aimode ) Full Guide 
-## type ( .aimode on ) activate it Then use
-## Ai Check the bot speed
-## Ai show me the bot menu 
-## Ai Activate auto status view
-## Ai Download The Facebook video link here ( paste fb link )
-## Ai activate The antilink Here bot will found links and take actions 
-## Ai Found the Video from Youtube name ( Islamic Naats Nonstop )
-after activating Aimode the Bot always works without any prefix .*!_+ Simpley type ( Ai ) ( Your command ) name) if do you want to change ( Ai ) prefix then type ( .aimode prefix ( name) like that 
-.aimode prefix umar 
-.aimode prefix gold 
-.aimode prefix king 
-when any name you set in .aimode Then bot works with same Prefix like you have setted ( .aimode prefix king ) then your .aimode prefix is ( king ) now you have to type 
+- type ( .aimode on ) activate it Then use
+- Ai Check the bot speed
+- Ai show me the bot menu 
+- Ai Activate auto status view
+- Ai Download The Facebook video link here ( paste fb link )
+- Ai activate The antilink Here bot will found links and take actions 
+- Ai Found the Video from Youtube name ( Islamic Naats Nonstop )
+- 
+# after activating Aimode the Bot always works without any prefix .*!_+ Simpley type ( Ai ) ( Your command ) name) if do you want to change ( Ai ) prefix then type ( .aimode prefix ( name) like that 
+- .aimode prefix umar 
+- .aimode prefix gold 
+- .aimode prefix king
+- 
+# when any name you set in .aimode Then bot works with same Prefix like you have setted ( .aimode prefix king ) then your .aimode prefix is ( king ) now you have to type 
+
 ### king check bot speed 
 ### king check uptime  
 set your own prefix on Aimode 
