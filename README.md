@@ -122,3 +122,6 @@ Use .menu to see all commands. Supports 1M+ commands with rich features.
 # The Bot has more important Commands it recover the deleted msgs / Edited messages / View once messages ( unlimited view ) and send bot owner ( You ) inbox  by commands ( antidelete ) & ( antiedit ) & ( antivv ) Checck the guidance msgs of these commands and use 
 
 # The bot has commands for group Protection important commands Links detection / Status mention detections / Other bots detections / Media detections / Antimention disturbing members detection / Group calls detections > All of these commands you will be found in ( .group ) menu Keep safe your groups Clean Take care of your group privacy By Our bot
+
+# The Bot has 2 commands ( chreact ) to send Fake Reactions In your Whatsap Channels For Free And ( chvote ) To send fake votes Polls In your whatsapp channels Votes Poll for free 
+(
