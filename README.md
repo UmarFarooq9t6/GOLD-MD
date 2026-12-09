@@ -87,5 +87,18 @@ Use .menu to see all commands. Supports 1M+ commands with rich features.
 # when any name you set in .aimode Then bot works with same Prefix like you have setted ( .aimode prefix king ) then your .aimode prefix is ( king ) now you have to type 
 
 ### king check bot speed 
-### king check uptime  
-set your own prefix on Aimode 
+### king check uptime
+### king show bot menu
+
+# set your own prefix on Aimode 
+
+
+# ( Botlanguage ) Command Guide 
+
+- Type simply ( botlanguage ) and see all countries codes and found your own Country code then type 
+- . botlanguage si < for sinhala bot language 
+- . botlanguage awa < for Awadi Bot language 
+- . botlanguage bal < for balouch bot language 
+- . botlanguage ur < for Urdu language bot 
+
+# found your county code in ( botlanguage ) Command guidance message Then change your bot language The whole bot will be translate in your own language And it will be never change language automatically ( but when change language the bot change ) 
