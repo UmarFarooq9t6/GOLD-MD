@@ -117,7 +117,7 @@ Use .menu to see all commands. Supports 1M+ commands with rich features.
 # Main Owner commands You will be found in ( .core ) Menu 
 
 # According to Download Movie The bot has only one command ( .movie ) To download Hollywood Bollywood Thriller movies wich all qualities available bot Will always ask you for quality and bot will Have the power to download Up to 40GB+ movies sizes without any crash lag freezer VERIFIED 100% 
-### But important note is there the whatsapp will reject upto 2gb Ducuments so bot will Crop The video And sent itn 1.9GB ducument part By part And send the full movies parts 
+# But important note is there the whatsapp will reject upto 2gb Ducuments so bot will Crop The video And sent itn 1.9GB ducument part By part And send the full movies parts 
 
 # The Bot has more important Commands it recover the deleted msgs / Edited messages / View once messages ( unlimited view ) and send bot owner ( You ) inbox  by commands ( antidelete ) & ( antiedit ) & ( antivv ) Checck the guidance msgs of these commands and use 
 
