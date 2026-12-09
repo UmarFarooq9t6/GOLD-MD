@@ -101,4 +101,14 @@ Use .menu to see all commands. Supports 1M+ commands with rich features.
 - . botlanguage bal < for balouch bot language 
 - . botlanguage ur < for Urdu language bot 
 
-# found your county code in ( botlanguage ) Command guidance message Then change your bot language The whole bot will be translate in your own language And it will be never change language automatically ( but when change language the bot change ) 
+# found your county code in ( botlanguage ) Command guidance message Then change your bot language The whole bot will be translate in your own language And it will be never change language automatically ( but when change language the bot change )
+
+# To change Bot styles fonts designs You have to try ( botstyle ) Command Like this 
+
+- .botstyle1
+- .botstyle2
+- .botstyle3
+- .botstyle4
+- .botstyle5
+
+# Keep going To 6,7,8,9...... to .botstyle480.... All botstyle gives you a new font design new bot style found your favorite Design and Apply On the bot Customize your bot
