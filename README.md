@@ -24,9 +24,9 @@
 
 # What is GOLD-MD?
 
-GOLD-MD is a Free WhatsApp Bot, Free WhatsApp AI MD Bot and Free WhatsApp MD Bot.
+### GOLD-MD is a Free WhatsApp Bot, Free WhatsApp AI MD Bot and Free WhatsApp MD Bot.
 
-If you are searching for free whatsapp bot, whatsapp ai md bot, whatsapp md, whatsapp bot free, ai whatsapp bot, md whatsapp bot, then GOLD-MD is for you.
+### If you are searching for free whatsapp bot, whatsapp ai md bot, whatsapp md, whatsapp bot free, ai whatsapp bot, md whatsapp bot, then GOLD-MD is for you.
 
 # Why GOLD-MD is Best?
 
@@ -116,12 +116,13 @@ Use .menu to see all commands. Supports 1M+ commands with rich features.
 
 # Main Owner commands You will be found in ( .core ) Menu 
 
-# According to Download Movie The bot has only one command ( .movie ) To download Hollywood Bollywood Thriller movies wich all qualities available bot Will always ask you for quality and bot will Have the power to download Up to 40GB+ movies sizes without any crash lag freezer VERIFIED 100% 
-# But important note is there the whatsapp will reject upto 2gb Ducuments so bot will Crop The video And sent itn 1.9GB ducument part By part And send the full movies parts 
+### According to Download Movie The bot has only one command ( .movie ) To download Hollywood Bollywood Thriller movies wich all qualities available bot Will always ask you for quality and bot will Have the power to download Up to 40GB+ movies sizes without any crash lag freezer VERIFIED 100% 
+### But important note is there the whatsapp will reject upto 2gb Ducuments so bot will Crop The video And sent itn 1.9GB ducument part By part And send the full movies parts 
 
-# The Bot has more important Commands it recover the deleted msgs / Edited messages / View once messages ( unlimited view ) and send bot owner ( You ) inbox  by commands ( antidelete ) & ( antiedit ) & ( antivv ) Checck the guidance msgs of these commands and use 
+### The Bot has more important Commands it recover the deleted msgs / Edited messages / View once messages ( unlimited view ) and send bot owner ( You ) inbox  by commands ( antidelete ) & ( antiedit ) & ( antivv ) Checck the guidance msgs of these commands and use 
 
-# The bot has commands for group Protection important commands Links detection / Status mention detections / Other bots detections / Media detections / Antimention disturbing members detection / Group calls detections > All of these commands you will be found in ( .group ) menu Keep safe your groups Clean Take care of your group privacy By Our bot
+### The bot has commands for group Protection important commands Links detection / Status mention detections / Other bots detections / Media detections / Antimention disturbing members detection / Group calls detections > All of these commands you will be found in ( .group ) menu Keep safe your groups Clean Take care of your group privacy By Our bot
 
-# The Bot has 2 commands ( chreact ) to send Fake Reactions In your Whatsap Channels For Free And ( chvote ) To send fake votes Polls In your whatsapp channels Votes Poll for free 
-(
+### The Bot has 2 commands ( chreact ) to send Fake Reactions In your Whatsap Channels For Free And ( chvote ) To send fake votes Polls In your whatsapp channels Votes Poll for free 
+
+### ONE SPECIAL THING ABOUT THIS BOT IS THAT THIS BOT HAS MEMORY. IF YOU CHANGE ANY SETTING LIKE (STATUS SEEN ON) (BOT NAME KING) (BOT PIC - PIC CHANGE) OR ANY OTHER SETTING IN THE BOT, THEN ALL THOSE SETTINGS REMAIN SAVED IN THE BOT'S MEMORY. THE BOT'S SERVERS KEEP CRASHING, SO AFTER THE SERVER CRASH WHEN THE SERVER COMES ONLINE AGAIN, ALL YOUR SETTINGS ARE LOADED AGAIN FROM THE MEMORY ONTO THE SERVER AND MADE AGAIN. THAT IS WHY EVEN IF THE SERVER STAYS OFF, WHENEVER IT COMES ONLINE, ALL YOUR SETTINGS ARE LOADED FROM THE MEMORY AND ALL THOSE SETTINGS REMAIN SAFE FOR YOU. WHATEVER SETTINGS YOU TURN ON OR OFF WILL REMAIN PERMANENTLY SAVED. AND YOUR BOTS, YOU PAIRED THEM FROM ONE SERVER, BUT IF THAT SERVER CRASHED, THEN YOUR BOT IS IMMEDIATELY MOVED TO ANOTHER SERVER AT THAT SAME TIME. YOUR BOT DOES NOT GO OFFLINE, NOR DOES IT GET LOGGED OUT. ALL OF THIS IS 100% VERIFIED.ONE SPECIAL THING ABOUT THIS BOT IS THAT THIS BOT HAS MEMORY. IF YOU CHANGE ANY SETTING LIKE (STATUS SEEN ON) (BOT NAME KING) (BOT PIC - PIC CHANGE) OR ANY OTHER SETTING IN THE BOT, THEN ALL THOSE SETTINGS REMAIN SAVED IN THE BOT'S MEMORY. THE BOT'S SERVERS KEEP CRASHING, SO AFTER THE SERVER CRASH WHEN THE SERVER COMES ONLINE AGAIN, ALL YOUR SETTINGS ARE LOADED AGAIN FROM THE MEMORY ONTO THE SERVER AND MADE AGAIN. THAT IS WHY EVEN IF THE SERVER STAYS OFF, WHENEVER IT COMES ONLINE, ALL YOUR SETTINGS ARE LOADED FROM THE MEMORY AND ALL THOSE SETTINGS REMAIN SAFE FOR YOU. WHATEVER SETTINGS YOU TURN ON OR OFF WILL REMAIN PERMANENTLY SAVED. AND YOUR BOTS, YOU PAIRED THEM FROM ONE SERVER, BUT IF THAT SERVER CRASHED, THEN YOUR BOT IS IMMEDIATELY MOVED TO ANOTHER SERVER AT THAT SAME TIME. YOUR BOT DOES NOT GO OFFLINE, NOR DOES IT GET LOGGED OUT. ALL OF THIS IS 100% VERIFIED.
