@@ -53,7 +53,7 @@ Use .botlanguage to change bot language. Supports 250+ languages of all countrie
 ## .botstyle - 480+ Fancy Designs
 Use .botstyle to change bot style. Supports 400+ fancy designs and stylish fonts.
 
-## .menu - 1M+ Commands
+## .menu - 100K+ Commands
 Use .menu to see all commands. Supports 1M+ commands with rich features.
 
 # Features
