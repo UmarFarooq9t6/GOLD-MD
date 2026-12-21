@@ -12,7 +12,7 @@
 
 
 <p align="center">
-  <img src="https://u.pone.rs/cbpxkahx.jpg" width="400" alt="GOLD-MD" />
+  <img src="https://i.ibb.co/gb34HCWr/gold-md.png" width="400" alt="GOLD-MD" />
 </p>
 
 <h1 align="center">Free Pair And Connect Whatsapp Bot</h1>
