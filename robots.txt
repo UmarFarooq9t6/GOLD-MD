@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://umarfarooq9t6.github.io/GOLD-MD/sitemap.xml
